@@ -61,14 +61,14 @@ const Hero = () => {
           <motion.h1 
             variants={itemVariants} 
             className="display-xl mb-2"
-            style={{ y: headingOffset }}
+            style={{ y: headingOffset * 1.5 }}
           >
             Hi, I'm
           </motion.h1>
           <motion.h1
             variants={itemVariants}
             className="display-xl text-accent-orange mb-12"
-            style={{ y: headingOffset }}
+            style={{ y: headingOffset * 1.5 }}
           >
             Anand.
           </motion.h1>
@@ -79,7 +79,7 @@ const Hero = () => {
           <motion.p
             variants={itemVariants}
             className="max-w-2xl text-xl md:text-2xl text-ink-soft leading-snug mb-12"
-            style={{ y: bioOffset }}
+            style={{ y: bioOffset * 1.2 }}
           >
             I <span className="highlight">design</span> and{" "}
             <span className="highlight">build</span> interfaces. Currently

@@ -17,7 +17,10 @@ export const useParallax = (speed = 0.5) => {
       if (elementTop < windowHeight && elementTop + rect.height > 0) {
         const scrolled = window.scrollY;
         const elementScrolled = scrolled + elementTop - windowHeight;
-        setOffset(elementScrolled * speed);
+        // Clamp the offset to prevent excessive shifts
+        const maxOffset = rect.height * 0.15;
+        const calculatedOffset = elementScrolled * speed;
+        setOffset(Math.max(-maxOffset, Math.min(maxOffset, calculatedOffset)));
       }
     };
 

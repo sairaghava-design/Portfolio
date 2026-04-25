@@ -19,7 +19,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className="fixed top-6 left-0 right-0 z-50 px-6 md:px-12 bg-cream">
+    <header className="fixed py-2 left-0 right-0 z-50 px-6 md:px-12 bg-cream">
       <nav className="max-w-7xl mx-auto flex items-center justify-between">
         {/* Wordmark — set in display font for personality */}
         <button

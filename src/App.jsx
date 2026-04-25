@@ -17,11 +17,11 @@ import Contact from "./components/sections/Contact";
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-cream text-ink">
+    <div className="relative min-h-screen bg-cream text-ink overflow-x-hidden">
       <ScrollBackground />
-      <div className="relative z-10">
+      <div className="relative z-10 overflow-x-hidden">
         <Navbar />
-        <main>
+        <main className="overflow-x-hidden">
           <Hero />
           <Experience />
           <Process />

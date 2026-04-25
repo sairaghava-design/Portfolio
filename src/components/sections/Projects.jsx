@@ -162,12 +162,15 @@ const ProjectCard = ({ project, index }) => {
   );
 };
 
-const Projects = () => (
+const Projects = () => {
+  const { ref: sectionRef, offset: sectionOffset } = useParallax(0.2);
+  return(
   <section
     id="projects"
     className="px-6 md:px-12 py-32 md:py-40 scroll-mt-20"
+    ref={sectionRef}
   >
-    <div className="max-w-7xl mx-auto">
+    <div className="max-w-7xl mx-auto" style={{ transform: `translateY(${sectionOffset}px)` }}>
       {/* Section header */}
       <motion.div
         initial={{ opacity: 0, y: 16 }}
@@ -209,6 +212,6 @@ const Projects = () => (
       </div>
     </div>
   </section>
-);
+)};
 
 export default Projects;

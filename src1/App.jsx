@@ -23,7 +23,7 @@ export default function App() {
   });
 
   return (
-    <div className="min-h-screen bg-zinc-950">
+    <div className="min-h-screen bg-zinc-950 overflow-x-hidden">
       <FloatingParticles />
       <motion.div
         className="fixed top-0 left-0 right-0 h-1 bg-primary-container z-[60] origin-left"
@@ -33,7 +33,7 @@ export default function App() {
       <Navbar />
       <SideBar />
 
-      <main className="pb-24">
+      <main className="pb-24 overflow-x-hidden">
         <Hero />
 
         <div className="max-w-7xl mx-auto px-6">
