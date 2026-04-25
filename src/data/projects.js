@@ -12,7 +12,7 @@ export const projects = [
     role: "Solo build · Real-world frontend skills assessment",
     tech: ["HTML/CSS", "JavaScript", "Chart.js", "Netlify"],
     accent: "orange",
-    image: null,
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=900&fit=crop",
     link: "#",
   },
   {
@@ -25,7 +25,7 @@ export const projects = [
     role: "Solo design · End-to-end case study",
     tech: ["Figma", "Design Systems", "Prototyping", "UX Research"],
     accent: "green",
-    image: null,
+    image: "https://images.unsplash.com/photo-1533050487297-4d71bcdd2085?w=1200&h=900&fit=crop",
     link: "#",
   },
   {
@@ -38,7 +38,7 @@ export const projects = [
     role: "Frontend & coordination",
     tech: ["React", "REST APIs", "Accessibility", "Responsive"],
     accent: "blue",
-    image: null,
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=900&fit=crop",
     link: "#",
   },
 ];

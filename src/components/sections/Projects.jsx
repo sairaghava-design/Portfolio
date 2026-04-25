@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { ArrowUpRight, ImageOff } from "lucide-react";
 import { projects } from "../../data/projects";
 import RevealHeading from "../effects/RevealHeading";
+import { useParallax } from "../../hooks/useParallax";
 
 // Accent color mappings — backgrounds, text, borders.
 // Tailwind needs explicit class names (no string interpolation) to include them in the build.
@@ -66,6 +67,7 @@ const Placeholder = ({ accent, title }) => {
 const ProjectCard = ({ project, index }) => {
   // Alternate alignment for rhythm — even rows lean left, odd rows lean right
   const isOdd = index % 2 === 1;
+  const { ref: imageRef, offset: imageOffset } = useParallax(0.3);
 
   return (
     <motion.article
@@ -98,7 +100,11 @@ const ProjectCard = ({ project, index }) => {
 
         <div className="grid md:grid-cols-2 gap-0">
           {/* Image / placeholder side */}
-          <div className="aspect-[4/3] md:aspect-auto md:min-h-[420px] order-2 md:order-1">
+          <div 
+            ref={imageRef}
+            className="aspect-[4/3] md:aspect-auto md:min-h-[420px] order-2 md:order-1 overflow-hidden"
+            style={{ y: imageOffset }}
+          >
             {project.image ? (
               <img
                 src={project.image}

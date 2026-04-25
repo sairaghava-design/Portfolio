@@ -1,11 +1,14 @@
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
+import { Palette } from "lucide-react";
+import { useTheme } from "@/src/context/ThemeContext";
 
 const NAV_ITEMS = ["Experience", "Stack", "Projects", "Contact"];
 const SECTIONS = ["home", "experience", "stack", "projects", "contact"];
 
 const Navbar = () => {
   const [activeTab, setActiveTab] = useState("home");
+  const { theme, toggleTheme } = useTheme();
 
   const scrollToSection = (id) => {
     setActiveTab(id);
@@ -89,6 +92,16 @@ const Navbar = () => {
           className="bg-primary-container text-black font-space font-bold px-6 py-2 rounded-lg text-sm transition-all"
         >
           Resume
+        </motion.button>
+        <motion.button
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          onClick={toggleTheme}
+          className="ml-3 flex items-center gap-2 bg-primary-container/20 text-primary-container font-space font-bold px-4 py-2 rounded-lg text-sm transition-all hover:bg-primary-container/30"
+          title={`Switch to ${theme === 'default' ? 'V2' : 'V1'}`}
+        >
+          <Palette size={16} />
+          <span>{theme === 'default' ? 'V2' : 'V1'}</span>
         </motion.button>
       </nav>
     </header>

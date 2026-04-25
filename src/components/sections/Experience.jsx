@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { jobs } from "../../data/jobs";
 import RevealHeading from "../effects/RevealHeading";
+import { useParallax } from "../../hooks/useParallax";
 
 // Map accent name → CSS class. Keeps the data file aesthetic-agnostic
 // (you could swap palettes without touching jobs.js).
@@ -37,20 +38,24 @@ const rowVariants = {
   },
 };
 
-const Experience = () => (
-  <section
-    id="experience"
-    className="px-6 md:px-12 py-32 md:py-40 scroll-mt-20"
-  >
-    <div className="max-w-7xl mx-auto">
-      {/* Section header — small label + big serif heading. Matt pattern. */}
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.6 }}
-        className="mb-20 md:mb-24"
-      >
+const Experience = () => {
+  const { ref: containerRef, offset: containerOffset } = useParallax(0.2);
+
+  return (
+    <section
+      id="experience"
+      className="px-6 md:px-12 py-32 md:py-40 scroll-mt-20 overflow-hidden"
+    >
+      <div className="max-w-7xl mx-auto" ref={containerRef}>
+        {/* Section header — small label + big serif heading. Matt pattern. */}
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.6 }}
+          className="mb-20 md:mb-24"
+          style={{ y: containerOffset }}
+        >
         <div className="flex items-center gap-3 mb-6">
           <span className="w-2 h-2 rounded-full bg-accent-orange" />
           <span className="text-xs uppercase tracking-[0.2em] font-medium text-ink-soft">
@@ -125,8 +130,9 @@ const Experience = () => (
           </motion.article>
         ))}
       </motion.div>
-    </div>
-  </section>
-);
+      </div>
+    </section>
+  );
+};
 
 export default Experience;

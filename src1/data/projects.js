@@ -5,7 +5,7 @@ export const featuredProject = {
     "Pixel-accurate conversion of an Adobe XD design into a fully responsive interface with Chart.js health metrics, deployed on Netlify.",
   tech: ["HTML/CSS", "JAVASCRIPT", "CHART.JS", "NETLIFY"],
   image:
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuB1Vmv76AM9cq2O1ephh8vxzLExhjUrNnIx5BepNbs3oOHeaJW_luaVniDQ1IxAG-wvGhcmafV7wAi1fQDh9zqaT-NPzlC4fkMGi2g7biSrYrPlA-hP5s5fAj0AP7-ZDrq6LldZSdKgQPIxxhPuPzXFkEk1yryTieylCj_r4JKDYNgL9fEdT6KELXEiL2qsGR6MsTJCK_NzCoJG38BEk9Rf_1XRDi3fW1fYCjj0weyqi0ocRAaIiEogm2Je_N5Uio7pREidvlB2Qrs",
+    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=900&fit=crop",
   link: "https://neural-canvas.example.com",
 };
 
@@ -16,7 +16,7 @@ export const sideProjects = [
     desc: "Mobile-first car rental app designed end-to-end in Figma — complete user flows, design system, onboarding to booking.",
     color: "secondary",
     image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuADTu0PC931aT2fRP89CzMVPbbfwS-qTrZ7HsecAQdVamdEuWvVv-zd7o0aeQKMSNRoYKtEJ2KMnXPdYBzwpVCJBcn5ER5NiQ3q7PUvSkM-8Hs4ayrybifQ03v7RdzNoap3Hi3qDZ_zoSyYPi1LRm5XX3hivksC3Bp6Tvq2Ycq8DcsJu6w6LV8xYa2H4YnALzeFlguRL5AJhFivAoGQYOQ4aBLCmTPMkuGpWCGcLvWvZqHVeezemVpk583LD8XprAPU6yc3iH5ZbiU",
+      "https://images.unsplash.com/photo-1533050487297-4d71bcdd2085?w=1200&h=900&fit=crop",
   },
   {
     title: "E-Learning Platform",
@@ -24,7 +24,7 @@ export const sideProjects = [
     desc: "Scalable e-learning platform with real-time APIs, built for students, teachers, and admins — accessibility-first across all devices.",
     color: "primary-container",
     image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuCgDUnxnAvVT75R80k3NfK-MR69n2J72UlXU6Mcn7JXwA3X4pDdAqSyyssHjwQ5_rQb0OehOzwqYx9OaqLsRukKRwDWDhqE_ZBpCkDVCwb204gdal-MHJ0rjXhl-jK5bIUzLxtXjEDflIlvywryOz0WxxqOXpqKfT4CQaieWv_EBVn2XhIhMU2sbIfk9rB_p_SZUur6Eh0yBtmZjIshbUvXheKXetwBInepPRPn_Ddjr0c-dmd1JCICiQoGCtomZap8zpXogvouRrM",
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=900&fit=crop",
   },
 ];
 
